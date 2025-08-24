@@ -7,10 +7,9 @@ const userSchema = new mongoose.Schema(
     age: { type: Number, min: 0 },
     sex: { type: String, enum: ["Male", "Female", "Other"] },
     language: [String],
-    intro: { type: String, maxlength: 200 },
+    intro: { type: String },
     phone: { type: String },
     address: { type: String },
-    isActive: { type: Boolean, default: true },
   },
   { timestamps: true }
 );
